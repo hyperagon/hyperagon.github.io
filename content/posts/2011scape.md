@@ -15,6 +15,13 @@ blocked_skills = []
 levels = [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
 ```
 
+The items that you get from the tutorial:
+```
+[inventories]
+inventory = [..., {id = "bronze_hatchet"}, {id = "tinderbox"}, {id = "small_fishing_net"}, {id = "shrimps"}, {id = "bucket"}, {id = "empty_pot"}, {id = "bread"}, {id = "bronze_pickaxe"}, {id = "bronze_dagger"}, {id = "bronze_sword"}, {id = "wooden_shield"}, {id = "shortbow"}, {id = "bronze_arrow",amount = 25}, ...]
+```
+
+
 To change quantities of items in your inventory change the number after each `amount=`:
 ```
 [inventories]
