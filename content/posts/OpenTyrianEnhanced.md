@@ -13,14 +13,6 @@ Here's my preferred load-out:
 ```
 {
   ...
-  "players": 1,
-  "episode": 1,
-  "section": 1,
-  "last_level": "NEW GAME",
-  "difficulty": "easy",
-  "initial_difficulty": "easy",
-  "cash": 0,
-  "data_cubes": 0,
   "ship": "Gencore Maelstrom",
   "front_weapon": {
     "name": "Zica Laser",
