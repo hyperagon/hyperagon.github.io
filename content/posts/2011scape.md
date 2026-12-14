@@ -75,4 +75,4 @@ And you can make that character an *admin* if you want it to have more commands 
 rights = "admin"
 ```
 
-You can a list of some [commands on their website](https://greghib.github.io/void/docs/commands.html).
+Get a list of some [commands on their website](https://greghib.github.io/void/docs/commands.html).
