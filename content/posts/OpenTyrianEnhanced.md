@@ -6,7 +6,7 @@ draft = true
 tags = ['tyrian']
 +++
 [OpenTyrian Enhanced](https://github.com/Patm4nzzz/opentyrian-enhanced) is nice,
-the only problem that I found was when you enable all ++mods** and it replaces the *Shop* items instead of making the list longer.
+the only problem that I found was when you enable all **mods** and it replaces the *Shop* items instead of making the list longer.
 
 It's very easy to modify save-files, just edit the *JSON* on the `userdata/saves/` folder.  
 Here's my preferred load-out:
