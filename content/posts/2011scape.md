@@ -69,7 +69,7 @@ unstable_foundations = "started"
 click_your_heels_three_times_task = true
 ```
 
-And you can make that character an *admin* if you want it to have more commands (like `god`):
+Make that character an *admin* if you want it to have more commands (like `god`):
 ```
 [variables]
 rights = "admin"
