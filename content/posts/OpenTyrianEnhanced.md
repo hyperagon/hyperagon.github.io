@@ -40,3 +40,5 @@ Here's my preferred load-out:
 }
 
 ```
+
+Note that having a solar shield (no energy used) and the gravitron generator (infinite energy) is unnecessary but nice to know.
