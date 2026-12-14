@@ -75,4 +75,4 @@ Make that character an *admin* if you want it to have more commands (like `god`)
 rights = "admin"
 ```
 
-Get a list of some [commands on their website](https://greghib.github.io/void/docs/commands.html).
+Get a list of some [commands on their website](https://greghib.github.io/void/docs/commands.html) or using the `commands` command.
