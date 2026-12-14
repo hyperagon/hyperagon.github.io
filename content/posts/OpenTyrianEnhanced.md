@@ -12,19 +12,15 @@ It's very easy to modify save-files, just edit the +JSON* on the 'userdata/saves
 Here's my preferred load-out:
 ```
 {
-  "format": "opentyrian-rewrite-campaign-save",
-  "format_version": 2,
-  "slot": 11,
-  "name": "BLAZE",
-  "saved_at": "2026-12-13T20:50:42",
+  ...
   "players": 1,
   "episode": 1,
   "section": 1,
   "last_level": "NEW GAME",
   "difficulty": "easy",
   "initial_difficulty": "easy",
-  "cash": 67008,
-  "data_cubes": 2,
+  "cash": 0,
+  "data_cubes": 0,
   "ship": "Gencore Maelstrom",
   "front_weapon": {
     "name": "Zica Laser",
