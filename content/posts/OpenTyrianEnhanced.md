@@ -31,8 +31,8 @@ Here's my preferred load-out:
   "secret_hint": 1
 }
 
-Not enough?
-``
+Not enough?}
+```
 {
   "format": "opentyrian-rewrite-campaign-save",
   "format_version": 2,
@@ -98,6 +98,7 @@ Not enough?
   "special": "Repulsor",
   "initial_episode": 1,
   "secret_hint": 1
+}
 }
 ```
 
