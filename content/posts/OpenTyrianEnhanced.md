@@ -36,19 +36,7 @@ Note that having a solar shield (no energy used) and the gravitron generator (in
 Not enough?
 ```
 {
-  "format": "opentyrian-rewrite-campaign-save",
-  "format_version": 2,
-  "slot": 1,
-  "name": "ULTIMATE",
-  "saved_at": "2026-12-17T14:28:12",
-  "players": 1,
-  "episode": 5,
-  "section": 17,
-  "last_level": "STATION",
-  "difficulty": "insanity",
-  "initial_difficulty": "easy",
-  "cash": 541745,
-  "data_cubes": 0,
+  ...
   "ship": "Prototype Stalker-C",
   "front_weapon": {
     "name": "Zica Laser",
