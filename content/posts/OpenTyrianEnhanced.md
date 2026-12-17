@@ -66,4 +66,4 @@ Not enough?
   "initial_episode": 1,
   "secret_hint": 1
 }
-
+```
