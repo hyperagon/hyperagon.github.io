@@ -30,7 +30,7 @@ Here's my preferred load-out:
   "initial_episode": 1,
   "secret_hint": 1
 }
-
+```
 Note that having a solar shield (no energy used) and the gravitron generator (infinite energy) is unnecessary but nice to know.
 
 Not enough?
