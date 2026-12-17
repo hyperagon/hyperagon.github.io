@@ -67,7 +67,7 @@ Not enough?}
 ```
 
 Not enough?
-``
+```
 {
   "format": "opentyrian-rewrite-campaign-save",
   "format_version": 2,
