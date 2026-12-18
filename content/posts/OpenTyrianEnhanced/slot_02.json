@@ -1,0 +1,31 @@
+{
+  "format": "opentyrian-rewrite-campaign-save",
+  "format_version": 2,
+  "slot": 2,
+  "name": "FAM",
+  "saved_at": "2026-12-17T21:27:14",
+  "players": 1,
+  "episode": 1,
+  "section": 2,
+  "last_level": "NEW GAME",
+  "difficulty": "easy",
+  "initial_difficulty": "easy",
+  "cash": 1000000,
+  "data_cubes": 0,
+  "ship": "Prototype Stalker-C",
+  "front_weapon": {
+    "name": "Zica Laser",
+    "power": 11
+  },
+  "rear_weapon": {
+    "name": "Sonic Wave",
+    "power": 11
+  },
+  "shield": "MicroCorp HXS Class C",
+  "generator": "Gravitron Pulse-Wave",
+  "left_sidekick": "Zica SuperCharger",
+  "right_sidekick": "Zica SuperCharger",
+  "special": "Repulsor",
+  "initial_episode": 1,
+  "secret_hint": 2
+}

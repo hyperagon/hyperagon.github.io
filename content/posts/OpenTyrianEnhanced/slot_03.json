@@ -1,0 +1,31 @@
+{
+  "format": "opentyrian-rewrite-campaign-save",
+  "format_version": 2,
+  "slot": 3,
+  "name": "FAM2",
+  "saved_at": "2026-12-17T21:53:04",
+  "players": 1,
+  "episode": 1,
+  "section": 40,
+  "last_level": "ASSASSIN",
+  "difficulty": "suicide",
+  "initial_difficulty": "easy",
+  "cash": 1208229,
+  "data_cubes": 0,
+  "ship": "Zica Twin Furnace",
+  "front_weapon": {
+    "name": "Zica Thermal Lance",
+    "power": 11
+  },
+  "rear_weapon": {
+    "name": "Hazudra Seeker Darts",
+    "power": 11
+  },
+  "shield": "MicroCorp HXS Class C",
+  "generator": "Gravitron Pulse-Wave",
+  "left_sidekick": "Zica SuperCharger",
+  "right_sidekick": "Zica SuperCharger",
+  "special": "Repulsor",
+  "initial_episode": 1,
+  "secret_hint": 2
+}
