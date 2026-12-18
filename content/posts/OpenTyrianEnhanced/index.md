@@ -59,3 +59,5 @@ Try it out by putting these files in `OpenTyrian2000-Enhanced/userdata/saves/`:
 - [Blaze (without mods)](slot_01.json)
 - [Fam (without mods)](slot_02.json)
 - [Fam2 (with mods)](slot_03.json)
+
+Note: The difficulty will change if your ship is overpowered.
