@@ -55,3 +55,8 @@ Not enough, you want it maxed out?
   "secret_hint": 1
 }
 ```
+
+Try it out by putting thee3 files in `OpenTyrian2000-Enhanced/userdata/saves/`:
+- [Blaze (without mods)](slot_01.json)
+- [Fam (without mods)](slot_02.json)
+- [Fam2 (with mods)](slot_03.json)
