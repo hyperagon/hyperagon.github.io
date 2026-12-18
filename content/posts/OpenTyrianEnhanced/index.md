@@ -2,7 +2,7 @@
 title = "OpenTyrian Enhanced"
 summary = "A Mix of the best things."
 date = 2026-12-15T08:10:34+01:00 
-draft = true
+draft = false
 tags = ['tyrian']
 +++
 [OpenTyrian Enhanced](https://github.com/Patm4nzzz/opentyrian-enhanced) is nice,
