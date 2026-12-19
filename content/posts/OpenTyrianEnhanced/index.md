@@ -1,9 +1,9 @@
 +++
 title = "OpenTyrian Enhanced"
 summary = "A Mix of the best things."
-date = 2026-12-15T08:10:34+01:00 
+date = 2026-12-18T08:10:34+01:00 
 draft = false
-tags = ['tyrian']
+tags = ['tyrian', 'holiday']
 +++
 [OpenTyrian Enhanced](https://github.com/Patm4nzzz/opentyrian-enhanced) is nice so [I made a video](https://youtu.be/C5u4p0KBLrQ7).
 
