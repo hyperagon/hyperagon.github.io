@@ -8,4 +8,4 @@ tags = ['inkscape']
 Here's my gift for 2027, a cute Fox made in [Inkscape](https://inkscape.org/).
 Watch [this video](https://www.youtube.com/watch?v=yI4K5RzguY8) to see me making it.
 And grab the file here:
-![Local Tools]fox.svg)
+![Foxy Fox](fox.svg)
